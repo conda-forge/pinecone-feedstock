@@ -50,7 +50,6 @@ requirements:
     - h2 >=3,<5
     # end httpx[http2]
     - msgspec >=0.19,<0.23
-    - orjson >=3.11,<4
     - anyio >=4.0
 
 tests:
