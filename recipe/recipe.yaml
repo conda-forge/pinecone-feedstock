@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pinecone
-  version: "11.0.0"
+  version: "11.1.0"
 
 package:
   name: pinecone
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pinecone/pinecone-${{ version }}.tar.gz
-  sha256: 441bc09017487c94b3c6cd0f604b5a01ff7199980ac4332f2acd3f6e8f3b57b6
+  sha256: ac2409ceaf704c67ab81ca211f2667643a5ea926c1a24627310a32c93a71fd05
 
 build:
   number: 0
